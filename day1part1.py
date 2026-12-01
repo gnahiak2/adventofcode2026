@@ -2001,5 +2001,5 @@ nums = [404,
 
 counts = Counter(nums)
 
-sorted_nums = sorted(nums, key=lambda n: (counts[n], n))
+sorted_nums = sorted(nums, key=lambda n: (counts[n], n), reverse=True)
 print(sorted_nums)
